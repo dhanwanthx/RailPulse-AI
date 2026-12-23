@@ -22,7 +22,7 @@ chmod +x start.sh
 Or run backend and frontend separately:
 
 ```bash
-# Backend (http://localhost:8000)
+# Backend (https://railpulse-ai-9077.onrender.com)
 cd backend
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
